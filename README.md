@@ -1,4 +1,4 @@
-# PyMomentum 1D
+# Simulasi Interaktif Dinamika Tumbukan 1D Berbasis Koefisien Restitusi
 
 Simulasi interaktif tumbukan satu dimensi (1D) berbasis Python untuk memvisualisasikan Hukum Kekekalan Momentum Linier dan perubahan energi kinetik pada berbagai jenis tumbukan. 
 
